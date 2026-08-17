@@ -1,0 +1,14 @@
+{
+  "name": "node-18-20-8-express-4-22-2-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.20.8"
+  },
+  "dependencies": {
+    "express": "4.22.2"
+  }
+}

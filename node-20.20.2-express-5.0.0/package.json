@@ -1,0 +1,14 @@
+{
+  "name": "node-20-20-2-express-5-0-0-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.20.2"
+  },
+  "dependencies": {
+    "express": "5.0.0"
+  }
+}
